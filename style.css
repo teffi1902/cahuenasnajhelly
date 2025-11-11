@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.titulo1 {
+    
+      color: #4a235a;
+    text-align: center;
+}
+.titulo{
+      color: #fff;
+  background-color: #a35ad8;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+.header {
+     background-color: #b87de9;
+  color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+.nav {
+ background-color: #c295eb;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.barra {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  display: inline-block;
+  margin: 20px;
+}
+.menu a {
+  text-decoration: none;
+   background-color: #d7b6f5;
+  color: #1e1e1e;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+.menu a:hover {
+    background-color: #a96be8;
+  color: #fff;
+  transform: scale(1.08);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.somi {
+   background-color: #c08be5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 29px;
+    margin: auto;
+}
+.section_left {
+    flex: 1;
+    padding-left: 20px;
+    color: rgb(255, 255, 255);
+    text-align: left;
+}
+.section_right{
+    flex: 2;
+    text-align: center;
+}  
+.section_right img {
+width: 100%;
+height: 100%;
+max-width: 300px;
+border-radius: 10px;
+}
+.inte {
+     background-color: #caa4f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 40px;
+    margin: auto;
+    gap: 30px;
+}  
+.section_intereses {
+    flex: 1;
+     text-align: left;
+     border-radius: 20px;
+}
+.section_galeria {
+    display: flex;
+ flex-wrap: wrap;
+ gap:5px;
+ justify-content: center;
+}
+.section_galeria img  {
+    width: calc(30% - 10px);
+ border-radius: 0.5em;
+ object-fit: cover;
+
+}
+.series {
+ background-color: #b47ed9;
+ color: rgb(255, 255, 255);
+ padding: 40px;
+ text-align: center;
+}
+.imgseries {
+ display: flex;
+ flex-wrap: wrap;
+ gap:5px;
+ justify-content: center;
+}
+.imgseries img{
+   width: calc(20% - 10px);
+ border-radius: 0.5em;
+ object-fit: cover;  
+}
+.musica{
+    padding: 20px;
+    text-align: center;
+       background-color: #d0a6f5;
+}
+.video {
+position: relative;
+  width: 60%;            
+  height: 0;
+  padding-bottom: 33.75%; 
+  margin: 0 auto;        
+  overflow: hidden;
+  border-radius: 12px;    
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); 
+}
+.video iframe{
+ position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gal {
+  background-color: #c28fe0;
+ color: rgb(255, 255, 255);
+ padding: 5px;
+ text-align: center;
+}
+.imagenes {
+ display: flex;
+ flex-wrap: wrap;
+ gap:5px;
+ justify-content: center;
+}
+.imagenes img {
+ width: calc(30% - 10px);
+ border-radius: 0.5em;
+ object-fit: cover;
+}
+.con  {
+    background-color: #b26fcf;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;  
+    font-size: 12px;
+}
+.btn-flecha {
+  position: fixed;
+  bottom: 20px;
+  right: 50px;
+  background-color: #be85d8;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+.jugadores {
+  background: linear-gradient(135deg, #b87fd9, #d8b4f8);
+  padding: 50px 20px;
+  border-radius: 20px;
+  color: #fff;
+  text-align: center;
+}
+.contenido-jugadores {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.bloque {
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 25px;
+  width: 420px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.bloque h2 {
+  color: #3a0d56;
+  border-radius: 12px;
+  display: inline-block;
+  padding: 8px 20px;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.galeria-jugadores {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 25px;
+  justify-content: center;
+}
+
+.jugador {
+  text-align: center;
+}
+
+.jugador img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.jugador img:hover {
+  transform: scale(1.08);
+}
+
+.jugador p {
+  margin-top: 8px;
+  color: #3a0d56;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.club img {
+  width: 140px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.club p {
+  font-size: 20px;
+  color: #3a0d56;
+  font-weight: bold;
+}
